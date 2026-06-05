@@ -1,10 +1,8 @@
-import React, { useState } from 'react';
-import { useStore } from '../store';
+import { useState } from 'react';
 import type { WorkflowNode, WorkflowEdge } from '../store';
-import { Play, Plus, ZoomIn, ZoomOut, Move, Settings, CheckCircle2, RefreshCw } from 'lucide-react';
+import { Play, Plus, ZoomIn, ZoomOut, CheckCircle2, RefreshCw } from 'lucide-react';
 
 export default function WorkflowBuilderView() {
-  const { workflows, setWorkflows } = useStore();
   const [nodes, setNodes] = useState<WorkflowNode[]>([
     { id: "1", type: "trigger", position: { x: 50, y: 150 }, data: { name: "Webhook Ingestion Trigger", details: "POST /v1/webhook" } },
     { id: "2", type: "decision", position: { x: 280, y: 150 }, data: { name: "Classification Decision", details: "Routing threshold > 0.82" } },

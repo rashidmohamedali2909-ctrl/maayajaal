@@ -1,13 +1,10 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { 
-  AreaChart, Area, BarChart, Bar, XAxis, YAxis, CartesianGrid, 
-  Tooltip, ResponsiveContainer, Legend, LineChart, Line, PieChart, Pie, Cell
+  BarChart, Bar, XAxis, YAxis, CartesianGrid, 
+  Tooltip, ResponsiveContainer
 } from 'recharts';
 import { 
-  Bot, ShieldAlert, Cpu, Layers, DollarSign, Database, 
-  Key, ShieldCheck, Settings, Users, Server, Play, 
-  RefreshCw, CheckCircle, AlertTriangle, AlertCircle, FileText, CheckCircle2,
-  Lock, Network, FileDown, Plus, Trash2, Edit, HelpCircle
+  ShieldAlert, Cpu, Layers, DollarSign
 } from 'lucide-react';
 import { useStore } from '../store';
 
@@ -311,7 +308,7 @@ export function ModelMgmtView() {
 // ==========================================
 export function PromptStudioView() {
   const [promptText, setPromptText] = useState("Act as a database optimization specialist. Analyze the input query and return the index parameters.");
-  const [version, setVersion] = useState("v1.4");
+  const [version] = useState("v1.4");
 
   return (
     <div className="space-y-6">
@@ -366,7 +363,7 @@ export function PromptStudioView() {
 // ==========================================
 export function MonitoringView() {
   const { telemetry } = useStore();
-  const [logs, setLogs] = useState<string[]>([
+  const [logs] = useState<string[]>([
     "INFO [2026-06-04 16:40:12] Auto-Coder dispatched task query to VectorDB index",
     "SUCCESS [2026-06-04 16:40:15] Retrieved 3 matches. Semantic scores: [0.945, 0.881, 0.762]",
     "INFO [2026-06-04 16:41:00] Master Supervisor ran telemetry system diagnostic check: status optimal",
@@ -436,15 +433,6 @@ export function FinOpsView() {
     { name: "Marketing", cost: 650.45 },
     { name: "Sales", cost: 412.10 }
   ];
-
-  const modelCosts = [
-    { name: "gpt-4o", cost: 1420 },
-    { name: "claude-3.5", cost: 890 },
-    { name: "gemini-1.5", cost: 210 },
-    { name: "deepseek", cost: 32 }
-  ];
-
-  const colors = ["#3b82f6", "#8b5cf6", "#10b981", "#f59e0b"];
 
   return (
     <div className="space-y-6">
@@ -653,7 +641,7 @@ export function UserTeamView() {
 // 10. API GATEWAY VIEW
 // ==========================================
 export function ApiGatewayView() {
-  const [apiKey, setApiKey] = useState('sk_super_9845f1b1c67d...');
+  const [apiKey] = useState('sk_super_9845f1b1c67d...');
   
   return (
     <div className="space-y-6">
@@ -823,7 +811,7 @@ export function SettingsView() {
 // 14. MEMORY VIEW
 // ==========================================
 export function MemoryView() {
-  const [memoryStore, setMemoryStore] = useState([
+  const [memoryStore] = useState([
     { key: "auth_router_patch", type: "Long-Term (Vector)", content: "User patched auth router to fix register function password hashes check.", date: "Today" },
     { key: "session_id_last", type: "Short-Term (Session)", content: "Session context window holds active conversation history logs.", date: "Today" },
     { key: "billing_limit_cap", type: "Long-Term (Vector)", content: "Supervisor warned admin that monthly spend hit 82% target threshold.", date: "Yesterday" }

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../store';
 import { 
-  Bot, Mail, Lock, User, Building, ArrowRight, ShieldAlert, Key, 
+  Bot, Mail, Lock, User, Building, ArrowRight, Key, 
   Sparkles, CheckCircle2, AlertCircle, RefreshCw 
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';

@@ -1,12 +1,12 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useStore } from '../store';
 import { 
   AreaChart, Area, BarChart, Bar, XAxis, YAxis, CartesianGrid, 
-  Tooltip, ResponsiveContainer, Legend, LineChart, Line
+  Tooltip, ResponsiveContainer, LineChart, Line
 } from 'recharts';
 import { 
-  Cpu, Activity, ShieldCheck, DollarSign, Terminal, 
-  Play, Users, Layers, AlertTriangle, Zap, Server
+  Activity, DollarSign, Terminal, 
+  Play, Users, Layers, Zap, Server
 } from 'lucide-react';
 
 export default function DashboardView() {
@@ -18,7 +18,7 @@ export default function DashboardView() {
     // Generate initial baseline chart history
     const history = [];
     for (let i = 10; i >= 0; i--) {
-      history.append ? null : history.push({
+      history.push({
         time: `${i}h ago`,
         requests: Math.floor(Math.random() * 400) + 200,
         cost: parseFloat((Math.random() * 5 + 2).toFixed(2)),

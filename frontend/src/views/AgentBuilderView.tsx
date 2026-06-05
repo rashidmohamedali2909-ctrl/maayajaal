@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useStore } from '../store';
 import type { Agent } from '../store';
-import { Plus, Copy, Trash2, Edit, Check, Settings, ShieldAlert, Cpu } from 'lucide-react';
+import { Plus, Copy, Trash2, Edit, ShieldAlert, Cpu } from 'lucide-react';
 
 export default function AgentBuilderView() {
   const { agents, setAgents } = useStore();

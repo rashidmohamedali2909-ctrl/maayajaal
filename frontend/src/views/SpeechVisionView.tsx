@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Mic, Volume2, Eye, Crop, UserCheck, ShieldAlert, Play, Square, Award } from 'lucide-react';
+import { useState } from 'react';
+import { Mic, Volume2, Eye, Crop, UserCheck, Square } from 'lucide-react';
 
 export default function SpeechVisionView() {
   const [isRecording, setIsRecording] = useState(false);

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useStore } from '../store';
-import { Send, Mic, Paperclip, Plus, Sparkles, MessageSquare, Bot, AlertCircle } from 'lucide-react';
+import { Send, Mic, Paperclip, Sparkles, Bot } from 'lucide-react';
 
 interface Message {
   id: number;
